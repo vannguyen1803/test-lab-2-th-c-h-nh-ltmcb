@@ -17,3 +17,9 @@ E:\LTMCB\TH2\TH2\obj\Debug\net8.0-windows\TH2.genruntimeconfig.cache
 E:\LTMCB\TH2\TH2\obj\Debug\net8.0-windows\ref\TH2.dll
 E:\LTMCB\TH2\TH2\obj\Debug\net8.0-windows\TH2.Bai2.resources
 E:\LTMCB\TH2\TH2\obj\Debug\net8.0-windows\TH2.Properties.Resources.resources
+E:\LTMCB\TH2\TH2\obj\Debug\net8.0-windows\TH2.Bai3.resources
+E:\LTMCB\TH2\TH2\obj\Debug\net8.0-windows\TH2.Bai4.resources
+E:\LTMCB\TH2\TH2\obj\Debug\net8.0-windows\TH2.Bai5.resources
+E:\LTMCB\TH2\TH2\obj\Debug\net8.0-windows\TH2.Bai6.resources
+E:\LTMCB\TH2\TH2\obj\Debug\net8.0-windows\TH2.Bai7.resources
+E:\LTMCB\TH2\TH2\obj\Debug\net8.0-windows\TH2.sourcelink.json

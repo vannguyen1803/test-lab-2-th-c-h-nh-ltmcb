@@ -4,6 +4,7 @@ using System.ComponentModel;
 using System.Data;
 using System.Drawing;
 using System.Linq;
+using System.Security.Policy;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
@@ -21,11 +22,16 @@ namespace TH2
         {
             try
             {
-                using (StreamReader sr = new StreamReader(@"E:\LTMCB\input1.txt"))
+                OpenFileDialog ofd = new OpenFileDialog();
+                if (ofd.ShowDialog() == DialogResult.OK)
                 {
-                    string result = sr.ReadToEnd();
-                    rtb_result.Text = result;
-                }
+                    string url = ofd.FileName;
+                    using (StreamReader sr = new StreamReader(url))
+                    {
+                        string result = sr.ReadToEnd();
+                        rtb_result.Text = result;
+                    }
+                }  
             }
             catch (Exception ex)
             {
@@ -38,12 +44,22 @@ namespace TH2
         {
             try
             {
-                using (StreamWriter sw = new StreamWriter(@"E:\LTMCB\ouput1.txt"))
+                SaveFileDialog sfd = new SaveFileDialog();
+                sfd.FileName = "output1.txt";
+                sfd.DefaultExt = "txt";
+                if (sfd.ShowDialog() == DialogResult.OK)
                 {
-                    sw.WriteLine(rtb_result.Text);
+                    string url = sfd.FileName;
 
+                    using (StreamWriter sw = new StreamWriter(url))
+                    {
+
+                        sw.WriteLine(rtb_result.Text.ToUpper());
+
+                    }
                 }
-                MessageBox.Show("Đọc file thành công", " ", MessageBoxButtons.OK, MessageBoxIcon.Information);
+               
+                MessageBox.Show("Ghi file thành công", " ", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
             catch (Exception ex)
             {
